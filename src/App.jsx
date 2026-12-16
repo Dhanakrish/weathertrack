@@ -449,7 +449,8 @@ function App() {
       </header>
 
       {/* Preset Quick Cities */}
-      <div className="wt-city-strip" aria-label="Quick city presets">
+      <main className="wt-main">
+        <div className="wt-city-strip" aria-label="Quick city presets">
         {PRESET_CITIES.map((preset) => (
           <button
             key={preset.id}
@@ -819,6 +820,17 @@ function App() {
           </div>
         </div>
       </section>
+      </main>
+
+      <footer className="wt-footer">
+        <span>WeatherTrack · Best-Window &amp; Personal Comfort Engine</span>
+        <span>
+          Forecast data by{' '}
+          <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">
+            Open-Meteo
+          </a>
+        </span>
+      </footer>
     </div>
   )
 }

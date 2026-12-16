@@ -7,6 +7,33 @@
   gap: 18px;
 }
 
+.wt-main {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.wt-footer {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.wt-footer a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.wt-footer a:hover {
+  text-decoration: underline;
+}
+
 @media (min-width: 640px) {
   .wt-shell {
     padding: 24px 24px 48px;
